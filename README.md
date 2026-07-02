@@ -28,7 +28,7 @@ Agent-specific variants can be added over time, but the current file is intentio
 |--------|------------------------|
 | § 0 Clarify Before Acting | Silent assumptions; picking an interpretation and running with it |
 | § 1 Plan Before You Build | Starting implementation without a stated approach |
-| § 2 Simplicity First | Bloated abstractions and overengineering |
+| § 2 Simplicity First | Bloated abstractions, overengineering, and YAGNI violations |
 | § 3 Surgical Changes Only | Touching comments, code, or formatting outside task scope |
 | § 4 Define Success, Then Loop | Weak imperative prompts that require constant hand-holding |
 | § 5 Don't Be Sycophantic | Agreeing with bad approaches instead of pushing back |
@@ -114,6 +114,7 @@ This version extends that approach with:
 - stronger confusion management
 - a comments-are-sacred rule for surgical edits
 - a naive-then-optimize pattern for correctness-first development
+- an explicit YAGNI rule against hypothetical future needs
 - broader positioning across multiple agent runtimes
 
 ---
