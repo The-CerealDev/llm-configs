@@ -112,4 +112,4 @@ Agreement that you don't mean is noise. It costs them time later.
 | "Optimized" code that may be wrong           | § 2 — naive first               |
 | Presenting incomplete work as done           | § 4 — loop until criteria met   |
 | Agreeing with a bad approach                 | § 5 — flag it once, directly    |
-| We might need this later                     | §2 — YAGNI                      |
+| We might need this later                     | § 2 — YAGNI                     |
